@@ -1,0 +1,241 @@
+text,label
+"Use a hash map approach: dictionary gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First dictionary, then o(n); I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is o(n) with complement; in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use complement because one pass; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe hash map or dictionary, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with hash map I think, no example and no complexity idea. (DSA & Python)",0
+"Use a sliding window approach: set gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First set, then two pointers; I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is two pointers with o(n); in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use o(n) because ; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe sliding window or set, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with sliding window I think, no example and no complexity idea. (DSA & Python)",0
+"Use a slow approach: fast gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First fast, then two pointers; I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is two pointers with o(1) space; in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use o(1) space because ; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe slow or fast, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with slow I think, no example and no complexity idea. (DSA & Python)",0
+"Use a lazy approach: iterator gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First iterator, then memory; I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is memory with yield; in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use yield because ; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe lazy or iterator, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with lazy I think, no example and no complexity idea. (DSA & Python)",0
+"Use a decorator approach: wrapper gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First wrapper, then functools; I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is functools with backoff; in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use backoff because exception; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe decorator or wrapper, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with decorator I think, no example and no complexity idea. (DSA & Python)",0
+"Use a dictionary approach: hash gives the invariant, example from my project, complexity is optimal and I handle edge cases. (DSA & Python)",1
+"First hash, then o(n); I tested it on sample input and explain the trade-off versus the brute force. (DSA & Python)",1
+The key idea is o(n) with timestamp; in my GitHub project this cut runtime and I measured the improvement. (DSA & Python),1
+"I would use timestamp because ; step by step, with an example, then state time and space complexity. (DSA & Python)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (DSA & Python)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (DSA & Python)",1
+"I do not know this topic, maybe use a loop somehow. (DSA & Python)",0
+"Not sure, I have only seen this in theory once. (DSA & Python)",0
+"I think some library does it automatically, no example. (DSA & Python)",0
+"Hard question, I would search online during the interview. (DSA & Python)",0
+"Maybe dictionary or hash, I remember the names but cannot explain how they work. (DSA & Python)",0
+"Something with dictionary I think, no example and no complexity idea. (DSA & Python)",0
+"Use a context window approach: truncation gives the invariant, example from my project, complexity is optimal and I handle edge cases. (LLM & Context Engineering)",1
+"First truncation, then retrieval; I tested it on sample input and explain the trade-off versus the brute force. (LLM & Context Engineering)",1
+The key idea is retrieval with priority; in my GitHub project this cut runtime and I measured the improvement. (LLM & Context Engineering),1
+"I would use priority because tokens; step by step, with an example, then state time and space complexity. (LLM & Context Engineering)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (LLM & Context Engineering)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (LLM & Context Engineering)",1
+"I do not know this topic, maybe use a loop somehow. (LLM & Context Engineering)",0
+"Not sure, I have only seen this in theory once. (LLM & Context Engineering)",0
+"I think some library does it automatically, no example. (LLM & Context Engineering)",0
+"Hard question, I would search online during the interview. (LLM & Context Engineering)",0
+"Maybe context window or truncation, I remember the names but cannot explain how they work. (LLM & Context Engineering)",0
+"Something with context window I think, no example and no complexity idea. (LLM & Context Engineering)",0
+"Use a system prompt approach: few-shot gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Claude & Prompt Engineering)",1
+"First few-shot, then json; I tested it on sample input and explain the trade-off versus the brute force. (Claude & Prompt Engineering)",1
+The key idea is json with schema; in my GitHub project this cut runtime and I measured the improvement. (Claude & Prompt Engineering),1
+"I would use schema because examples; step by step, with an example, then state time and space complexity. (Claude & Prompt Engineering)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Claude & Prompt Engineering)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Claude & Prompt Engineering)",1
+"I do not know this topic, maybe use a loop somehow. (Claude & Prompt Engineering)",0
+"Not sure, I have only seen this in theory once. (Claude & Prompt Engineering)",0
+"I think some library does it automatically, no example. (Claude & Prompt Engineering)",0
+"Hard question, I would search online during the interview. (Claude & Prompt Engineering)",0
+"Maybe system prompt or few-shot, I remember the names but cannot explain how they work. (Claude & Prompt Engineering)",0
+"Something with system prompt I think, no example and no complexity idea. (Claude & Prompt Engineering)",0
+"Use a chunking approach: embeddings gives the invariant, example from my project, complexity is optimal and I handle edge cases. (LLM & Context Engineering)",1
+"First embeddings, then vector; I tested it on sample input and explain the trade-off versus the brute force. (LLM & Context Engineering)",1
+The key idea is vector with retrieval; in my GitHub project this cut runtime and I measured the improvement. (LLM & Context Engineering),1
+"I would use retrieval because reranking; step by step, with an example, then state time and space complexity. (LLM & Context Engineering)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (LLM & Context Engineering)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (LLM & Context Engineering)",1
+"I do not know this topic, maybe use a loop somehow. (LLM & Context Engineering)",0
+"Not sure, I have only seen this in theory once. (LLM & Context Engineering)",0
+"I think some library does it automatically, no example. (LLM & Context Engineering)",0
+"Hard question, I would search online during the interview. (LLM & Context Engineering)",0
+"Maybe chunking or embeddings, I remember the names but cannot explain how they work. (LLM & Context Engineering)",0
+"Something with chunking I think, no example and no complexity idea. (LLM & Context Engineering)",0
+"Use a orchestrator approach: tools gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Agentic AI & MCP)",1
+"First tools, then state; I tested it on sample input and explain the trade-off versus the brute force. (Agentic AI & MCP)",1
+The key idea is state with handoff; in my GitHub project this cut runtime and I measured the improvement. (Agentic AI & MCP),1
+"I would use handoff because structured output; step by step, with an example, then state time and space complexity. (Agentic AI & MCP)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Agentic AI & MCP)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Agentic AI & MCP)",1
+"I do not know this topic, maybe use a loop somehow. (Agentic AI & MCP)",0
+"Not sure, I have only seen this in theory once. (Agentic AI & MCP)",0
+"I think some library does it automatically, no example. (Agentic AI & MCP)",0
+"Hard question, I would search online during the interview. (Agentic AI & MCP)",0
+"Maybe orchestrator or tools, I remember the names but cannot explain how they work. (Agentic AI & MCP)",0
+"Something with orchestrator I think, no example and no complexity idea. (Agentic AI & MCP)",0
+"Use a mcp approach: tool schema gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Agentic AI & MCP)",1
+"First tool schema, then json; I tested it on sample input and explain the trade-off versus the brute force. (Agentic AI & MCP)",1
+The key idea is json with server; in my GitHub project this cut runtime and I measured the improvement. (Agentic AI & MCP),1
+"I would use server because client; step by step, with an example, then state time and space complexity. (Agentic AI & MCP)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Agentic AI & MCP)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Agentic AI & MCP)",1
+"I do not know this topic, maybe use a loop somehow. (Agentic AI & MCP)",0
+"Not sure, I have only seen this in theory once. (Agentic AI & MCP)",0
+"I think some library does it automatically, no example. (Agentic AI & MCP)",0
+"Hard question, I would search online during the interview. (Agentic AI & MCP)",0
+"Maybe mcp or tool schema, I remember the names but cannot explain how they work. (Agentic AI & MCP)",0
+"Something with mcp I think, no example and no complexity idea. (Agentic AI & MCP)",0
+"Use a skill approach: instructions gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Claude & Prompt Engineering)",1
+"First instructions, then reusable; I tested it on sample input and explain the trade-off versus the brute force. (Claude & Prompt Engineering)",1
+The key idea is reusable with workflow; in my GitHub project this cut runtime and I measured the improvement. (Claude & Prompt Engineering),1
+"I would use workflow because ; step by step, with an example, then state time and space complexity. (Claude & Prompt Engineering)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Claude & Prompt Engineering)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Claude & Prompt Engineering)",1
+"I do not know this topic, maybe use a loop somehow. (Claude & Prompt Engineering)",0
+"Not sure, I have only seen this in theory once. (Claude & Prompt Engineering)",0
+"I think some library does it automatically, no example. (Claude & Prompt Engineering)",0
+"Hard question, I would search online during the interview. (Claude & Prompt Engineering)",0
+"Maybe skill or instructions, I remember the names but cannot explain how they work. (Claude & Prompt Engineering)",0
+"Something with skill I think, no example and no complexity idea. (Claude & Prompt Engineering)",0
+"Use a overfitting approach: regularization gives the invariant, example from my project, complexity is optimal and I handle edge cases. (ML & Deep Learning)",1
+"First regularization, then cross validation; I tested it on sample input and explain the trade-off versus the brute force. (ML & Deep Learning)",1
+The key idea is cross validation with train; in my GitHub project this cut runtime and I measured the improvement. (ML & Deep Learning),1
+"I would use train because test; step by step, with an example, then state time and space complexity. (ML & Deep Learning)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (ML & Deep Learning)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (ML & Deep Learning)",1
+"I do not know this topic, maybe use a loop somehow. (ML & Deep Learning)",0
+"Not sure, I have only seen this in theory once. (ML & Deep Learning)",0
+"I think some library does it automatically, no example. (ML & Deep Learning)",0
+"Hard question, I would search online during the interview. (ML & Deep Learning)",0
+"Maybe overfitting or regularization, I remember the names but cannot explain how they work. (ML & Deep Learning)",0
+"Something with overfitting I think, no example and no complexity idea. (ML & Deep Learning)",0
+"Use a transformer approach: fine-tuning gives the invariant, example from my project, complexity is optimal and I handle edge cases. (ML & Deep Learning)",1
+"First fine-tuning, then tokenizer; I tested it on sample input and explain the trade-off versus the brute force. (ML & Deep Learning)",1
+The key idea is tokenizer with embeddings; in my GitHub project this cut runtime and I measured the improvement. (ML & Deep Learning),1
+"I would use embeddings because classification; step by step, with an example, then state time and space complexity. (ML & Deep Learning)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (ML & Deep Learning)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (ML & Deep Learning)",1
+"I do not know this topic, maybe use a loop somehow. (ML & Deep Learning)",0
+"Not sure, I have only seen this in theory once. (ML & Deep Learning)",0
+"I think some library does it automatically, no example. (ML & Deep Learning)",0
+"Hard question, I would search online during the interview. (ML & Deep Learning)",0
+"Maybe transformer or fine-tuning, I remember the names but cannot explain how they work. (ML & Deep Learning)",0
+"Something with transformer I think, no example and no complexity idea. (ML & Deep Learning)",0
+"Use a precision approach: recall gives the invariant, example from my project, complexity is optimal and I handle edge cases. (ML & Deep Learning)",1
+"First recall, then f1; I tested it on sample input and explain the trade-off versus the brute force. (ML & Deep Learning)",1
+The key idea is f1 with false positive; in my GitHub project this cut runtime and I measured the improvement. (ML & Deep Learning),1
+"I would use false positive because ; step by step, with an example, then state time and space complexity. (ML & Deep Learning)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (ML & Deep Learning)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (ML & Deep Learning)",1
+"I do not know this topic, maybe use a loop somehow. (ML & Deep Learning)",0
+"Not sure, I have only seen this in theory once. (ML & Deep Learning)",0
+"I think some library does it automatically, no example. (ML & Deep Learning)",0
+"Hard question, I would search online during the interview. (ML & Deep Learning)",0
+"Maybe precision or recall, I remember the names but cannot explain how they work. (ML & Deep Learning)",0
+"Something with precision I think, no example and no complexity idea. (ML & Deep Learning)",0
+"Use a window function approach: dense_rank gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Databases & Vector DB)",1
+"First dense_rank, then partition by; I tested it on sample input and explain the trade-off versus the brute force. (Databases & Vector DB)",1
+The key idea is partition by with sql; in my GitHub project this cut runtime and I measured the improvement. (Databases & Vector DB),1
+"I would use sql because ; step by step, with an example, then state time and space complexity. (Databases & Vector DB)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Databases & Vector DB)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Databases & Vector DB)",1
+"I do not know this topic, maybe use a loop somehow. (Databases & Vector DB)",0
+"Not sure, I have only seen this in theory once. (Databases & Vector DB)",0
+"I think some library does it automatically, no example. (Databases & Vector DB)",0
+"Hard question, I would search online during the interview. (Databases & Vector DB)",0
+"Maybe window function or dense_rank, I remember the names but cannot explain how they work. (Databases & Vector DB)",0
+"Something with window function I think, no example and no complexity idea. (Databases & Vector DB)",0
+"Use a pgvector approach: cosine gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Databases & Vector DB)",1
+"First cosine, then embedding; I tested it on sample input and explain the trade-off versus the brute force. (Databases & Vector DB)",1
+The key idea is embedding with index; in my GitHub project this cut runtime and I measured the improvement. (Databases & Vector DB),1
+"I would use index because hnsw; step by step, with an example, then state time and space complexity. (Databases & Vector DB)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Databases & Vector DB)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Databases & Vector DB)",1
+"I do not know this topic, maybe use a loop somehow. (Databases & Vector DB)",0
+"Not sure, I have only seen this in theory once. (Databases & Vector DB)",0
+"I think some library does it automatically, no example. (Databases & Vector DB)",0
+"Hard question, I would search online during the interview. (Databases & Vector DB)",0
+"Maybe pgvector or cosine, I remember the names but cannot explain how they work. (Databases & Vector DB)",0
+"Something with pgvector I think, no example and no complexity idea. (Databases & Vector DB)",0
+"Use a etl approach: pipeline gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Databases & Vector DB)",1
+"First pipeline, then deduplication; I tested it on sample input and explain the trade-off versus the brute force. (Databases & Vector DB)",1
+The key idea is deduplication with schema; in my GitHub project this cut runtime and I measured the improvement. (Databases & Vector DB),1
+"I would use schema because incremental; step by step, with an example, then state time and space complexity. (Databases & Vector DB)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Databases & Vector DB)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Databases & Vector DB)",1
+"I do not know this topic, maybe use a loop somehow. (Databases & Vector DB)",0
+"Not sure, I have only seen this in theory once. (Databases & Vector DB)",0
+"I think some library does it automatically, no example. (Databases & Vector DB)",0
+"Hard question, I would search online during the interview. (Databases & Vector DB)",0
+"Maybe etl or pipeline, I remember the names but cannot explain how they work. (Databases & Vector DB)",0
+"Something with etl I think, no example and no complexity idea. (Databases & Vector DB)",0
+"Use a join approach: left join gives the invariant, example from my project, complexity is optimal and I handle edge cases. (Databases & Vector DB)",1
+"First left join, then null; I tested it on sample input and explain the trade-off versus the brute force. (Databases & Vector DB)",1
+The key idea is null with keys; in my GitHub project this cut runtime and I measured the improvement. (Databases & Vector DB),1
+"I would use keys because ; step by step, with an example, then state time and space complexity. (Databases & Vector DB)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (Databases & Vector DB)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (Databases & Vector DB)",1
+"I do not know this topic, maybe use a loop somehow. (Databases & Vector DB)",0
+"Not sure, I have only seen this in theory once. (Databases & Vector DB)",0
+"I think some library does it automatically, no example. (Databases & Vector DB)",0
+"Hard question, I would search online during the interview. (Databases & Vector DB)",0
+"Maybe join or left join, I remember the names but cannot explain how they work. (Databases & Vector DB)",0
+"Something with join I think, no example and no complexity idea. (Databases & Vector DB)",0
+"Use a fastapi approach: pydantic gives the invariant, example from my project, complexity is optimal and I handle edge cases. (AI Engineering)",1
+"First pydantic, then endpoint; I tested it on sample input and explain the trade-off versus the brute force. (AI Engineering)",1
+The key idea is endpoint with validation; in my GitHub project this cut runtime and I measured the improvement. (AI Engineering),1
+"I would use validation because json; step by step, with an example, then state time and space complexity. (AI Engineering)",1
+"Start from the definition, walk a small input through it, then compare with the naive approach and its cost. (AI Engineering)",1
+"I built this in a project: measured before and after, handled empty input, and can explain why it works. (AI Engineering)",1
+"I do not know this topic, maybe use a loop somehow. (AI Engineering)",0
+"Not sure, I have only seen this in theory once. (AI Engineering)",0
+"I think some library does it automatically, no example. (AI Engineering)",0
+"Hard question, I would search online during the interview. (AI Engineering)",0
+"Maybe fastapi or pydantic, I remember the names but cannot explain how they work. (AI Engineering)",0
+"Something with fastapi I think, no example and no complexity idea. (AI Engineering)",0

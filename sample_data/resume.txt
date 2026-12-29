@@ -1,0 +1,6 @@
+Kopparthi Lokesh — B.Tech CSE (AI & ML), Kalasalingam University.
+Python, SQL, machine learning, scikit-learn, LLM, RAG, embeddings, PostgreSQL, FastAPI, Power BI, Excel.
+Projects: built RAG semantic-search notes app (90% top-3 accuracy, sub-300ms);
+MediScan OCR + LLM extraction (95% field accuracy);
+ERP Purchase-to-Pay SQL and Power BI dashboard (30 POs, 20 acceptance tests pass).
+GitHub: github.com/kopparthiLokesh

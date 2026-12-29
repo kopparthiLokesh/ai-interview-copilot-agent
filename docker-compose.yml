@@ -1,0 +1,15 @@
+# Optional: run with Docker instead of the setup/run scripts.
+#   docker compose up --build
+# Then open http://127.0.0.1:8000  (Ctrl+C to stop)
+services:
+  app:
+    build: .
+    container_name: ai-interview-copilot
+    ports:
+      - "8000:8000"
+    # Free API keys from your local .env, if you created one.
+    # Missing .env is fine - the app runs in mock/demo mode.
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

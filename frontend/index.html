@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Interview Copilot Agent</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:#0b1220;color:#e8eef7}
+header{padding:28px 24px;background:linear-gradient(120deg,#123,#0e5a6d)}
+h1{margin:0;font-size:30px}.sub{opacity:.85;margin-top:6px}
+main{max-width:1080px;margin:auto;padding:20px;display:grid;gap:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:#131c2e;border:1px solid #263650;border-radius:14px;padding:16px}
+textarea{width:100%;height:170px;box-sizing:border-box;background:#0b1220;color:#e8eef7;border:1px solid #33496b;border-radius:10px;padding:10px}
+button{background:#14b8a6;border:0;color:#04201c;font-weight:700;padding:12px 20px;border-radius:10px;cursor:pointer;font-size:16px}
+.score{font-size:52px;font-weight:800;color:#2dd4bf}.chip{display:inline-block;background:#1e3a5f;border-radius:99px;padding:4px 10px;margin:3px}
+.gap{background:#5f2b1e}.q{border-top:1px solid #263650;padding:10px 0}.why{opacity:.75;font-size:13px}
+</style></head><body>
+<header><h1>AI Interview Copilot Agent</h1>
+<div class="sub">Multi-agent (Analyzer · Question · Evaluator) + RAG vector search + MCP-style tools · Demo mode, no API key needed</div></header>
+<main>
+<div class="grid">
+<section class="card"><h2>Your resume</h2><textarea id="resume">Kopparthi Lokesh — B.Tech CSE (AI & ML). Python, SQL, machine learning, scikit-learn, LLM, RAG, embeddings, PostgreSQL, FastAPI, Power BI, Excel.
+Projects: built RAG semantic-search notes app (90% top-3, sub-300ms); MediScan OCR+LLM extraction (95% accuracy); ERP Purchase-to-Pay SQL/Power BI dashboard. GitHub projects deployed with Streamlit.</textarea></section>
+<section class="card"><h2>Job description</h2><textarea id="jd">AI Engineering Intern: Claude AI, Claude Skills, advanced prompt engineering, LLM and context engineering, Agentic AI, MCP multi-agent systems, machine learning, deep learning, database architecture, data engineering, vector databases (pgvector), DSA, algorithms and Python. FastAPI preferred.</textarea></section>
+</div>
+<button onclick="analyze()">Analyze skill gap & generate questions</button>
+<section class="card" id="out" hidden></section>
+<section class="card"><h2>Practice answer</h2>
+<p class="why">Pick a question ID from results (e.g. dsa-1), write your answer, get scored.</p>
+<input id="qid" value="dsa-1" style="padding:10px;border-radius:8px;width:120px">
+<textarea id="answer" style="height:90px">I use a hash map dictionary in one pass: for each number check complement target minus number, store index. Example from my project deduplication. Time complexity O(n), space O(n).</textarea>
+<br><br><button onclick="evaluateAnswer()">Score my answer</button>
+<pre id="evalout"></pre></section>
+</main>
+<script>
+async function analyze(){
+ const r=await fetch('/api/analyze',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({resume:resume.value,jd:jd.value,n_questions:6})});
+ const d=await r.json(),a=d.analysis,out=document.getElementById('out');out.hidden=false;
+ out.innerHTML=`<div class="score">${a.score}/100</div><p>Skill coverage ${a.coverage_pct}% · ${a.model}</p>
+ <h3>Matched</h3>${a.matched_skills.map(s=>`<span class="chip">${s}</span>`).join('')||'None'}
+ <h3>Gaps to learn</h3>${a.gap_skills.map(s=>`<span class="chip gap">${s}</span>`).join('')||'None'}
+ <h3>Study plan</h3><ul>${d.study_plan.map(s=>`<li>${s}</li>`).join('')}</ul>
+ <h3>Interview questions for you</h3>${d.questions.map(q=>`<div class="q"><b>[${q.id}] ${q.category} · ${q.difficulty}</b><br>${q.question}<div class="why">${q.why}</div></div>`).join('')}
+ <p class="why">LLM coach: ${d.llm_coach.provider}</p>`;
+}
+async function evaluateAnswer(){
+ const r=await fetch('/api/evaluate',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({question_id:qid.value,answer:answer.value})});
+ const d=await r.json();
+ evalout.textContent=`Score: ${d.score}/100\nHit: ${(d.keywords_hit||[]).join(', ')}\nMissed: ${(d.keywords_missed||[]).join(', ')}\nFeedback: ${(d.feedback||[]).join(' ')}`;
+}
+</script></body></html>

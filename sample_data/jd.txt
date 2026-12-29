@@ -1,0 +1,5 @@
+AI Engineering Intern. Skills: Claude AI, Claude Skills, advanced prompt
+engineering, AI engineering, LLMs, context engineering, Agentic AI, MCP,
+multi-agent systems, machine learning, deep learning, database architecture,
+data engineering, vector databases (pgvector), data structures, algorithms,
+Python, FastAPI, PostgreSQL, SQL.

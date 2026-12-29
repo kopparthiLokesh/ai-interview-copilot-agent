@@ -1,0 +1,6 @@
+# Demo + tests need NO installs (Python 3.10+ stdlib only).
+# Only for the web API:
+fastapi>=0.110
+uvicorn>=0.29
+# Optional, for the ML/DL model (backend/ml_model.py):
+scikit-learn>=1.4

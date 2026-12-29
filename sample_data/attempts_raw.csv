@@ -1,0 +1,13 @@
+attempt_id,candidate,question_id,skill,score,attempted_at
+1, Lokesh ,dsa-1,DSA,90,2026-12-20
+2,Lokesh,dsa-2,dsa,70,2026-12-20
+2,Lokesh,dsa-2,dsa,70,2026-12-20
+3,Lokesh,ml-1,Machine Learning,,2026-12-21
+4,,db-1,sql,55,2026-12-21
+5,Lokesh,db-2,Vector Database,150,2026-12-22
+6,Lokesh,agt-2,MCP,65,2026-12-22
+7,Lokesh,llm-1,LLM,80,2026-12-23
+8,Lokesh,py-1,python,95,2026-12-23
+9,Lokesh,ml-2,Deep Learning,40,2026-12-24
+10,Lokesh,db-3,Data Engineering,60,2026-12-24
+11,Lokesh,dsa-1,dsa,92,2026-12-25

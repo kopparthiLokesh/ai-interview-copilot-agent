@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data_engineering/warehouse.db
+.env
+.venv/
+__pycache__/
+data_engineering/warehouse.db
